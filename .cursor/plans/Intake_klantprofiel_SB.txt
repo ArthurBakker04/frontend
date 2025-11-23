@@ -1,0 +1,396 @@
+Intake klantprofiel
+
+ALGEMEEN (eenmalig)
+
+1. BEDRIJFSGEGEVENS
+
+   1. Bedrijfsnaam
+   2. Adres (adres hoofdvestiging, straat + huisnummer, postcode, plaats)
+   3. Telefoonnummer algemeen
+   4. KVK nummer (api met KVK mogelijk? Prefill van aantal gegevens?)
+   5. SBI code (api met KVK mogelijk, zie hierboven)
+   6. Oprichtingsdatum
+   7. Rechtspersoon (BV, NV, VoF, Stichting)
+   8. Contactpersoon/functie (meerdere contacten kunnen invullen naam/functie/telefoonnummer/emailadres)
+   9. Is er verbondenheid met andere ondernemingen
+      [ ] Ja
+      [ ] Nee
+      
+      Maakt de organisatie onderdeel uit van een fiscale eenheid voor de Vpb?
+      [ ] Ja
+      [ ] Nee
+
+   10. Erkend leerbedrijf
+       [ ] Ja
+       [ ] Nee
+
+   11. Buitenlandse vestigingen? Zo ja waar?
+
+   12. Bij welke bank(en) bankier je?
+       [ ] Rabobank
+       [ ] ABN AMRO
+       [ ] ING
+       [ ] Triodos
+       [ ] SNS Bank
+       [ ] ASN Bank
+       [ ] Van Lanschot
+       [ ] Regiobank
+       [ ] KNAB
+       [ ] Bunq
+       [ ] Overig
+
+   13. MKB status
+       [ ] Ja
+       [ ] Nee
+
+   14. Aantal werknemers in rechtspersoon
+       [ ] 1-10
+       [ ] 11-20
+       [ ] 21-50
+       [ ] 51-100
+       [ ] 101-250
+       [ ] 251 ->
+
+   15. Aantal werknemers in de groep (indien van toepassing)
+       [ ] 1-10
+       [ ] 11-20
+       [ ] 21-50
+       [ ] 51-100
+       [ ] 101-250
+       [ ] 251 ->
+
+
+2. BEDRIJFSACTIVITEITEN
+
+   2.1 Binnen welke van de 9 topsector(en) is het bedrijf actief?
+       Meerdere antwoorden mogelijk.
+
+       AGRI & FOOD
+       [ ] Landbouw
+       [ ] Tuinbouw
+       [ ] Veehouderij
+       [ ] Voedselverwerking
+       [ ] Logistiek van voedselstromen
+
+       CHEMIE
+       [ ] Basischemie
+       [ ] Kunststoffen
+       [ ] Coatings
+       [ ] Farmaceutische chemie
+       [ ] Duurzame chemie en biobased materials
+
+       CREATIEVE INDUSTRIE
+       [ ] Design
+       [ ] Media
+       [ ] Gaming
+       [ ] Mode
+       [ ] Architectuur
+       [ ] Kunst en cultuur
+
+       ENERGIE
+       [ ] Duurzame energie (wind, zon, biomassa)
+       [ ] Energieopslag
+       [ ] Energiebesparing
+       [ ] Slimme netwerken
+
+       HIGH TECH SYSTEMEN EN MATERIALEN (HTSM)
+       [ ] Hightechmachines
+       [ ] Materialen
+       [ ] Nanotechnologie
+       [ ] Ruimtevaart
+       [ ] Automotive
+       [ ] Halfgeleiders
+
+       LIFE SCIENCES & HEALTH (LSH)
+       [ ] Geneesmiddelenontwikkeling
+       [ ] Medische technologie
+       [ ] Biotech
+       [ ] Diagnostiek
+       [ ] Zorginnovaties
+
+       LOGISTIEK
+       [ ] Transport
+       [ ] Opslag
+       [ ] Supply chain management
+       [ ] Distributie
+       [ ] Havens
+       [ ] Luchtvaart
+
+       TUINBOUW & UITGANGSMATERIALEN
+       [ ] Glastuinbouw
+       [ ] Zaadveredeling
+       [ ] Bloembollen
+       [ ] Sierteelt
+       [ ] Duurzame productiesystemen
+
+       WATER
+       [ ] Watertechnologie
+       [ ] Deltatechnologie
+       [ ] Maritieme sector
+       [ ] Kustbescherming
+       [ ] Drinkwaterbeheer
+
+       [ ] Niet actief binnen een topsector
+
+
+   2.2 In welke branche is je bedrijf actief?
+
+       A. LANDBOUW, BOSBOUW EN VISSERIJ
+       [ ] Akkerbouw, veeteelt, tuinbouw
+       [ ] Bosbouw, houtkap
+       [ ] Visserij en aquacultuur
+
+       B. WINNING VAN DELFSTOFFEN
+       [ ] Steenkool-, olie- en gaswinning
+       [ ] Winning van metalen en andere delfstoffen
+
+       C. INDUSTRIE (VERWERKENDE INDUSTRIE)
+       [ ] Voedingsmiddelenindustrie
+       [ ] Textiel, kleding, hout, papier
+       [ ] Chemie, metaal, machines, elektronica
+       [ ] Transportmiddelen (auto's, schepen, vliegtuigen)
+
+       D. PRODUCTIE EN DISTRIBUTIE VAN ELEKTRICITEIT, GAS, STOOM EN GEKOELDE LUCHT
+
+       E. WATERWINNING EN AFVALBEHEER
+       [ ] Waterleidingbedrijven
+       [ ] Rioolbeheer
+       [ ] Afvalinzameling en -verwerking
+       [ ] Milieubeheer
+
+       F. BOUWNIJVERHEID
+       [ ] Woningbouw en utiliteitsbouw
+       [ ] Grond-, weg- en waterbouw
+       [ ] Installatiebedrijven en afwerking
+
+       G. GROOT- EN DETAILHANDEL; REPARATIE VAN AUTO'S
+       [ ] Groothandel en handelsbemiddeling
+       [ ] Detailhandel (winkels, webshops)
+       [ ] Reparatie van auto's en motorfietsen
+
+       H. VERVOER EN OPSLAG
+       [ ] Wegtransport, scheepvaart, luchtvaart
+       [ ] Goederenbehandeling en opslag
+       [ ] Post en koeriersdiensten
+
+       I. HORECA
+       [ ] Hotels, pensions, vakantieparken
+       [ ] Restaurants, cafés, catering
+
+       J. INFORMATIE EN COMMUNICATIE
+       [ ] Uitgeverijen, film, radio en tv
+       [ ] Telecom
+       [ ] ICT-dienstverlening, softwareontwikkeling
+
+       K. FINANCIËLE INSTELLINGEN
+       [ ] Banken, verzekeraars
+       [ ] Vermogensbeheer en beurshandel
+
+       L. VERHUUR VAN EN HANDEL IN ONROEREND GOED
+
+       M. SPECIALISTISCHE ZAKELIJKE DIENSTEN
+       [ ] Juridisch, accountancy, belastingadvies
+       [ ] Architecten, ingenieurs
+       [ ] Reclame, marktonderzoek, consultancy
+
+       N. VERHUUR EN OVERIGE ZAKELIJKE DIENSTEN
+       [ ] Uitzendbureaus, schoonmaak
+       [ ] Beveiliging, reisbureaus
+       [ ] Verhuur van machines en apparaten
+
+       O. OPENBAAR BESTUUR EN DEFENSIE; VERPLICHTE SOCIALE VERZEKERINGEN
+
+       P. ONDERWIJS
+       [ ] Basisonderwijs, voortgezet, mbo, hbo, universiteiten
+       [ ] Opleidings- en trainingsinstituten
+
+       Q. GEZONDHEIDS- EN WELZIJNSZORG
+       [ ] Ziekenhuizen, huisartsen, tandartsen
+       [ ] Verpleging, verzorging, jeugdzorg
+
+       R. CULTUUR, SPORT EN RECREATIE
+       [ ] Podiumkunsten, musea, bibliotheken
+       [ ] Sportverenigingen, fitness
+       [ ] Pretparken, recreatie
+
+       S. OVERIGE DIENSTVERLENING
+       [ ] Kappers, schoonheidssalons
+       [ ] Uitvaartzorg, wasserijen
+       [ ] Reparatie van consumentenartikelen
+
+       T. HUISHOUDENS ALS WERKGEVER
+       [ ] Huishoudelijk personeel in loondienst
+
+       U. EXTRATERRITORIALE ORGANISATIES EN LICHAMEN
+       [ ] Internationale organisaties (EU, VN, NAVO)
+
+
+SPECIFIEK (per thema)
+
+1. INNOVATIE & R&D
+
+   1.1 Zijn er nieuwe processen, producten of diensten die jullie aan het ontwikkelen zijn?
+       [ ] Nee (naar volgende thema)
+       [ ] Ja, te weten
+           [ ] Fysieke producten/hardware
+           [ ] ICT/Software
+           [ ] Technisch wetenschappelijk
+
+   1.2 In welke fase zit jullie innovatie?
+       [ ] Idee en conceptfase (brainstormen, verkenning, marktonderzoek, haalbaarheid)
+       [ ] Onderzoek en ontwikkeling (fundamenteel onderzoek, proof of concept, eerste (lab)tests)
+       [ ] Prototyping & testfase (bouwen prototypes/testen en experimenteren, ontwerp aanpassen)
+       [ ] Pilot & demonstratie
+       [ ] Opschaling en marktintroductie
+
+   1.3 Zijn er samenwerkingen met anderen buiten de eigen groep?
+       [ ] Ja
+           [ ] MKB bedrijf NL
+           [ ] Groot bedrijf NL
+           [ ] Kennisinstelling NL
+           [ ] Overheid NL
+       [ ] Nee
+
+
+2. DIGITALISERING & AUTOMATISERING
+
+   2.1 Lopen er projecten op het gebied van digitalisering/automatisering/dataficering?
+       [ ] Ja
+       [ ] Nee
+
+   2.2 Welke technologieën worden toegepast?
+       [ ] AI
+       [ ] Sensoren
+       [ ] Robotarmen
+       [ ] Data-analyse
+       [ ] Anders
+
+   2.3 Heeft u plannen voor investeringen op het gebied van cybersecurity?
+       [ ] Ja
+       [ ] Nee
+
+
+3. INTERNATIONALISEREN & EXPORTEREN
+
+   3.1 Wil je uitbreiden naar het buitenland?
+       [ ] Ja
+       [ ] Nee
+
+   3.2 Welke landen zijn interessant? (Open vraag)
+
+   3.3 Is er al een internationale strategie of exportplan opgesteld?
+       [ ] Ja
+       [ ] Nee
+
+   3.7 In welke fase zit het bedrijf tot het betreden van nieuwe markten?
+       [ ] Marktonderzoek
+       [ ] Deelname aan (digitale) beurzen of handelsmissies
+       [ ] Demonstratieproject of pilot bij een buitenlandse klant
+       [ ] Haalbaarheidsstudie of investeringsvoorbereiding
+
+   3.8 Zijn er samenwerkingen met anderen buiten de eigen groep?
+       [ ] Ja
+           [ ] MKB bedrijf NL
+           [ ] Groot bedrijf NL
+           [ ] Kennisinstelling NL
+           [ ] Overheid NL
+           [ ] MKB bedrijf buitenland
+           [ ] Groot bedrijf buitenland
+           [ ] Kennisinstelling buitenland
+           [ ] RVO/Brancheorganisatie
+       [ ] Nee
+
+
+4. VERDUURZAMING
+
+   4.1 Zijn er plannen om te gaan investeren in verduurzaming?
+       [ ] Ja
+           [ ] Verduurzaming gebouwen
+           [ ] Verduurzaming wagenpark/machines
+           [ ] Opwekken/opslag van duurzame energie
+       [ ] Nee
+
+
+5. CIRCULARITEIT
+
+   5.1 Zijn er plannen om te gaan investeren in circulariteit?
+       [ ] Ja
+           [ ] Afval- en reststromen
+           [ ] Biobased, gerecycelde of hernieuwbare grondstoffen
+           [ ] Circulaire productieprocessen of ketens
+       [ ] Nee
+
+   5.2 Wordt er samengewerkt met ketenpartners, kennisinstellingen of andere bedrijven?
+       [ ] Ja
+           [ ] MKB bedrijf NL
+           [ ] Groot bedrijf NL
+           [ ] Kennisinstelling NL
+           [ ] Overheid NL
+       [ ] Nee
+
+   5.3 In welke fase bevindt het project zich?
+       [ ] Idee
+       [ ] Haalbaarheidsonderzoek
+       [ ] Pilot
+       [ ] Uitrol
+
+
+6. PERSONEEL & SCHOLING
+
+   6.1 Zijn er medewerkers met een leer- of ontwikkelachterstand?
+       [ ] Ja
+       [ ] Nee
+
+   6.2 Worden er BBL-/BOL-leerlingen of stagiairs begeleid (praktijkleren subsidie)?
+       [ ] Ja
+       [ ] Nee
+
+   6.3 Zijn er plannen om binnenkort mensen aan te nemen met een afstand tot de arbeidsmarkt?
+       [ ] Ja
+       [ ] Nee
+
+   6.4 Is er binnen de organisatie behoefte aan een strategisch opleidingsplan of leer- en ontwikkelbeleid?
+       [ ] Ja
+       [ ] Nee
+
+   6.5 Wordt er geïnvesteerd in?
+       [ ] Individuele opleidingen - diploma's - certificaten
+       [ ] Organisatiebrede trajecten (leercultuur, leerplatforms, duurzame inzetbaarheid)
+       [ ] Vitaliteit en duurzame inzetbaarheid
+
+   6.6 Gaat het om verplichte scholing (bijv. veiligheidscertificaten)?
+       [ ] Ja
+       [ ] Nee
+
+   6.7 Wordt er samengewerkt met partners, kennisinstellingen of andere bedrijven?
+       [ ] Ja
+           [ ] MKB bedrijf NL
+           [ ] Groot bedrijf NL
+           [ ] Kennisinstelling NL
+           [ ] Overheid NL
+       [ ] Nee
+
+
+7. MAATSCHAPPELIJKE IMPACT
+
+   7.1 Is je organisatie actief mbt maatschappelijke projecten of ontwikkelingen?
+       [ ] Ja
+       [ ] Nee
+
+   7.2 Wordt er samengewerkt met partners, kennisinstellingen of andere bedrijven?
+       [ ] Ja
+           [ ] MKB bedrijf NL
+           [ ] Groot bedrijf NL
+           [ ] Kennisinstelling NL
+           [ ] Overheid NL
+       [ ] Nee
+
+
+8. FINANCIERING
+
+   8.1 Is er behoefte aan extra bedrijfsfinanciering?
+
+   8.2 Is er een inschatting te maken van de hoogte van de financiering?
+       [ ] Tot 100.000,-
+       [ ] Van 100.000,- tot 250.000,-
+       [ ] > 250.000,-
